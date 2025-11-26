@@ -1,0 +1,35 @@
+@font-face {
+  font-family: "verdana"; /* Give your font a name */
+  src: url("fonts/verdana.woff") format("woff");
+  font-weight: normal; /* Define font weight if needed */
+  font-style: normal; /* Define font style if needed */
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main_header {
+  color: white;
+  font-size: 50px;
+  padding: 50px 0 50px 0;
+}
+
+.header_link {
+  font-size: 16px;
+  color: aquamarine;
+}
