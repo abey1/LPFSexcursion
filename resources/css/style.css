@@ -26,10 +26,57 @@ header {
 .main_header {
   color: white;
   font-size: 50px;
-  padding: 50px 0 50px 0;
+  margin: 50px 0 50px 0;
 }
 
 .header_link {
   font-size: 16px;
   color: aquamarine;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+main > video {
+  margin-top: 50px;
+}
+
+main > h1 {
+  color: white;
+  margin-top: 50px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 300;
+  font-size: 42px;
+}
+
+main > h2 {
+  color: gray;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 21px;
+  margin-top: 50px;
+}
+
+main > img {
+  margin-top: 30px;
+}
+
+main > a {
+  font-size: 16px;
+  color: aquamarine;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 30px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.copy_right {
+  color: gray;
 }
